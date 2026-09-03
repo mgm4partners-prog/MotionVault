@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <Link to="/" className="flex items-center gap-2.5">
-              <img src="/logo.svg" alt="MotionVault" className="h-6 w-6" />
+              <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="MotionVault" className="h-6 w-6" />
               <span className="text-[15px] font-semibold text-zinc-950">
                 灵感库 <span className="font-mono">MotionVault</span>
               </span>

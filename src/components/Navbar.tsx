@@ -12,7 +12,8 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 h-14 border-b border-zinc-200 bg-white/80 backdrop-blur">
       <div className="mx-auto flex h-full max-w-6xl items-center justify-between px-4 sm:px-6">
         <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <img src="/logo.svg" alt="MotionVault" className="h-6 w-6" />
+          {/* 站点部署在子路径（/<仓库名>/）下，public 资源需带 BASE_URL 前缀 */}
+          <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="MotionVault" className="h-6 w-6" />
           <span className="text-[15px] font-semibold text-zinc-950">
             灵感库 <span className="font-mono">MotionVault</span>
           </span>
