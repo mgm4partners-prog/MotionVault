@@ -54,7 +54,7 @@ export default function Navbar() {
             捕捉工具
           </NavLink>
           <a
-            href="https://github.com/YOUR-NAME/motionvault"
+            href="https://github.com/xiyu519/MotionVault"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
