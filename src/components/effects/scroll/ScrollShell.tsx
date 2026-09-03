@@ -51,6 +51,9 @@ export default function ScrollShell({ children, className }: ScrollShellProps) {
       <div className="relative flex w-full justify-center">
         <div
           ref={scrollerRef}
+          /* Lenis 会在文档级劫持 wheel 事件，导致此容器只能拖滚动条；
+             data-lenis-prevent 让滚轮在此容器内恢复原生滚动。 */
+          data-lenis-prevent
           className={cn(
             'mv-scroll relative h-[320px] w-[400px] max-w-full overflow-y-auto overscroll-contain rounded-xl border border-zinc-200 bg-white',
             className,
