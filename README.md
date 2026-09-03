@@ -3,7 +3,7 @@
 A minimalist web animation inspiration library — 202 effects across 10 categories, each with a copy-ready AI prompt — plus **MotionLens**, a tool that turns any website's animation into a reusable prompt.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/xiyu519/motionvault/actions/workflows/ci.yml/badge.svg)](https://github.com/xiyu519/motionvault/actions/workflows/ci.yml)
+[![CI](https://github.com/xiyu519/MotionVault/actions/workflows/ci.yml/badge.svg)](https://github.com/xiyu519/MotionVault/actions/workflows/ci.yml)
 [![Effects](https://img.shields.io/badge/effects-202-black.svg)](#features)
 
 ![MotionVault demo](docs/assets/demo-site.gif)
@@ -38,6 +38,8 @@ MotionVault addresses the first with a browsable library where every effect ship
 
 ## Demo
 
+**Live site: <https://xiyu519.github.io/MotionVault/>**
+
 ![MotionVault site](docs/assets/demo-site.gif)
 
 ![MotionLens capture](docs/assets/demo-capture.gif)
@@ -60,8 +62,8 @@ The site also ships a built-in walkthrough of the MotionLens pipeline (pick → 
 Requires **Node.js ≥ 20** (22 recommended; `.nvmrc` pins 22).
 
 ```bash
-git clone https://github.com/xiyu519/motionvault.git
-cd motionvault
+git clone https://github.com/xiyu519/MotionVault.git
+cd MotionVault
 npm install
 npm run dev        # http://localhost:3000
 ```
@@ -124,7 +126,7 @@ MotionVault effects are original implementations. MotionLens extracts **facts ab
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=xiyu519/motionvault&type=Date)](https://star-history.com/#xiyu519/motionvault&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=xiyu519/MotionVault&type=Date)](https://star-history.com/#xiyu519/MotionVault&Date)
 
 ---
 
@@ -180,8 +182,8 @@ MotionVault 解决第一个：一个可浏览的灵感库，每个效果都附�
 需要 **Node.js ≥ 20**（推荐 22，`.nvmrc` 已固定）。
 
 ```bash
-git clone https://github.com/xiyu519/motionvault.git
-cd motionvault
+git clone https://github.com/xiyu519/MotionVault.git
+cd MotionVault
 npm install
 npm run dev        # http://localhost:3000
 ```
@@ -244,4 +246,4 @@ MotionVault 的效果均为原创实现。MotionLens 只提取**动效的参数�
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=xiyu519/motionvault&type=Date)](https://star-history.com/#xiyu519/motionvault&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=xiyu519/MotionVault&type=Date)](https://star-history.com/#xiyu519/MotionVault&Date)
