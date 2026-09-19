@@ -84,7 +84,9 @@ export default function Capture() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch('/motionlens-url.txt')
+    // 站点部署在子路径（/<仓库名>/）下，public 资源需带 BASE_URL 前缀，
+    // 根绝对路径 /motionlens-url.txt 会 404（同 Navbar 的 logo.svg）。
+    fetch(`${import.meta.env.BASE_URL}motionlens-url.txt`)
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.text();
